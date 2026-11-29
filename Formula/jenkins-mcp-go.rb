@@ -11,7 +11,7 @@ class JenkinsMcpGo < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/vinaycharlie01/jenkins-mcp-go/releases/download/v1.0.0/jenkins-mcp-go_darwin_amd64.tar.gz"
-      sha256 "3980f81c6c9102102a3fa53f1f334b0d148059b5b36bbcfe035c18736bad2af5"
+      sha256 "fe93ae73dcd7e680a83ac938cdbdefcd478badcedb007d7fc8541c861b25cc12"
 
       define_method(:install) do
         bin.install "jenkins-mcp-go"
@@ -20,7 +20,7 @@ class JenkinsMcpGo < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/vinaycharlie01/jenkins-mcp-go/releases/download/v1.0.0/jenkins-mcp-go_darwin_arm64.tar.gz"
-      sha256 "c226bac24bd6cbf22a9803fee6725f50474a23498682ec7ad30c9ddb73f7e21f"
+      sha256 "4349395ec11eb14b042a7d526b6388e196f43c9a609f3585d9cdbd200f1078d4"
 
       define_method(:install) do
         bin.install "jenkins-mcp-go"
@@ -32,7 +32,7 @@ class JenkinsMcpGo < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/vinaycharlie01/jenkins-mcp-go/releases/download/v1.0.0/jenkins-mcp-go_linux_amd64.tar.gz"
-      sha256 "b6475c96089fde30d6bc63bd61f1ddcb4b66112f3bcc5b9f7459cb88ee9c9164"
+      sha256 "bd0b29728bef58eb437c0754c8edefce7572b358d2dbd6e0db7f40fc980e6eae"
       define_method(:install) do
         bin.install "jenkins-mcp-go"
         bin.install_symlink "jenkins-mcp-go" => "jenkins-mcp"
@@ -40,7 +40,7 @@ class JenkinsMcpGo < Formula
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/vinaycharlie01/jenkins-mcp-go/releases/download/v1.0.0/jenkins-mcp-go_linux_arm64.tar.gz"
-      sha256 "05520d55b79cf508105d06c94773f47fe74ccc57c59b27f51b2ea184efb0705a"
+      sha256 "8751876b5d55f0a97ffe1bf42acd1913eba2f0a8c36574c8c25da7d0642b65b6"
       define_method(:install) do
         bin.install "jenkins-mcp-go"
         bin.install_symlink "jenkins-mcp-go" => "jenkins-mcp"
