@@ -11,7 +11,7 @@ class ArgocdMcpGo < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_darwin_amd64.tar.gz"
-      sha256 "3488f65739b73ebf708035215a36e6619ce80b750fc65b1132924299eb8e0af0"
+      sha256 "61050e81a852a212658e032ef8a205893998d5d2fb397beaec6dcdb091e150c2"
 
       define_method(:install) do
         bin.install "argocd-mcp-go"
@@ -20,7 +20,7 @@ class ArgocdMcpGo < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_darwin_arm64.tar.gz"
-      sha256 "aedfc51da39951d1d7a1d1e9a3e60fcb2f6ec3799d793c8f4a36a6fc89e1dd0a"
+      sha256 "7d3980b48e058047a3506acb445d53fb32b3382bbb5c48887a7b86698c093d82"
 
       define_method(:install) do
         bin.install "argocd-mcp-go"
@@ -32,7 +32,7 @@ class ArgocdMcpGo < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_linux_amd64.tar.gz"
-      sha256 "38e6a1be737b659937dd880cd365f01722ff561d5304e563f44e70d275927acd"
+      sha256 "fc47339cb8dd050fef3e970ca762b26a50f9ed9509fa0aaefd04f34c03e1c57d"
       define_method(:install) do
         bin.install "argocd-mcp-go"
         bin.install_symlink "argocd-mcp-go" => "devops-mcp"
@@ -40,7 +40,7 @@ class ArgocdMcpGo < Formula
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_linux_arm64.tar.gz"
-      sha256 "aea4ffd7deb36af2da5d6d8b4ee8f654a7586cdc4bf6a9f405061edf9ca2dafd"
+      sha256 "478494f30e6464b0986a25bc627c5e4717eebe72fe6191f3b6f15eafa15b0832"
       define_method(:install) do
         bin.install "argocd-mcp-go"
         bin.install_symlink "argocd-mcp-go" => "devops-mcp"
