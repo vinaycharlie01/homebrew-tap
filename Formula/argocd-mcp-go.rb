@@ -5,13 +5,13 @@
 class ArgocdMcpGo < Formula
   desc "Read-only Argo CD MCP server for AI assistants"
   homepage "https://github.com/vinaycharlie01/argocd-mcp-go"
-  version "1.0.0"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_darwin_amd64.tar.gz"
-      sha256 "61050e81a852a212658e032ef8a205893998d5d2fb397beaec6dcdb091e150c2"
+      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.2/argocd-mcp-go_darwin_amd64.tar.gz"
+      sha256 "57d127c80295af138b9ca2392a03cda7a012be198007897e223d6cbd811d850a"
 
       define_method(:install) do
         bin.install "argocd-mcp-go"
@@ -19,8 +19,8 @@ class ArgocdMcpGo < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_darwin_arm64.tar.gz"
-      sha256 "7d3980b48e058047a3506acb445d53fb32b3382bbb5c48887a7b86698c093d82"
+      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.2/argocd-mcp-go_darwin_arm64.tar.gz"
+      sha256 "691291942b805d105cbf1fd4f6541ea19bcd7efb470a73f3f8a5d396e42222b0"
 
       define_method(:install) do
         bin.install "argocd-mcp-go"
@@ -31,16 +31,16 @@ class ArgocdMcpGo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_linux_amd64.tar.gz"
-      sha256 "fc47339cb8dd050fef3e970ca762b26a50f9ed9509fa0aaefd04f34c03e1c57d"
+      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.2/argocd-mcp-go_linux_amd64.tar.gz"
+      sha256 "3798a3cc4294cac2098934da39e0cebed2225f60102bfcad972cfd334109f3de"
       define_method(:install) do
         bin.install "argocd-mcp-go"
         bin.install_symlink "argocd-mcp-go" => "devops-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.0/argocd-mcp-go_linux_arm64.tar.gz"
-      sha256 "478494f30e6464b0986a25bc627c5e4717eebe72fe6191f3b6f15eafa15b0832"
+      url "https://github.com/vinaycharlie01/argocd-mcp-go/releases/download/v1.0.2/argocd-mcp-go_linux_arm64.tar.gz"
+      sha256 "56ccbde8b7fdeab5e23ba4fc8616d583f2e6cda73d1bd1d7ec49e6e4f427b217"
       define_method(:install) do
         bin.install "argocd-mcp-go"
         bin.install_symlink "argocd-mcp-go" => "devops-mcp"
